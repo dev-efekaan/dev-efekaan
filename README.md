@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Efe Kaan Kavalcı</h1>
-<h3 align="center">Software Engineering Student • Flutter, C++ &amp; Computer Vision</h3>
+<h3 align="center">Software Engineer • Flutter, C++ &amp; Computer Vision</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dev-efekaan&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
@@ -30,23 +30,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="36" height="36" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="blender" width="36" height="36" />
 </p>
-
 <br>
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-efekaan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-efekaan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dev-efekaan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<br>
-
 ### 📫 Connect With Me
 <p align="left">
   <a href="https://www.linkedin.com/in/KULLANICI-ADIN/" target="_blank">
